@@ -21,6 +21,9 @@ public class Main {
         e1.introducePerson();
 
     }
-int failtest = 1
+    int failtest = 1
+    int failtest = 2
+    int failtest = 3
+
 
 }
