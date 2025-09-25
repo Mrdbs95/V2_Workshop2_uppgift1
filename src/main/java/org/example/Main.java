@@ -20,7 +20,5 @@ public class Main {
         c1.introducePerson();
         e1.introducePerson();
 
-
-
     }
 }
